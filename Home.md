@@ -41,3 +41,7 @@ So, here is how the output will be for a user search.
 If a user doesn't exist on github the message will be displayed as follows.
 
 ![](https://github.com/RithinPaul-Stack/ICP4_WebProgramming/blob/main/images/Screenshot%20(291).png)
+
+Here is the video link for the explanation of the ICP.
+
+https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=703c9182-5276-4f87-abec-ada80130afdf
